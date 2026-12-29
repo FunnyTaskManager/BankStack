@@ -1,6 +1,6 @@
-## Interface: 30300
+## Interface: 50400
 ## Title: BankStack
-## Author: Kemayo
+## Author: Sirus
 ## Notes: |@Version: 3@|From bags we came, to bank we return
 ## Version: v19
 ## LoadOnDemand: 0
